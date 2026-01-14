@@ -1,0 +1,259 @@
+Server
+    A server is a computer program or system that listens to client requests, process them and send back a response.
+
+Request 
+    Client asking for a service
+
+Response 
+    Server providing the service 
+
+Protocol 
+    Rules of communication between two systems
+
+URl 
+    A web address pointing to a resource
+
+PORT 
+    Gate through which a app runs
+
+IP 
+    a unique address for a machine that is connected to internet.
+
+Encryption vs Encoding 
+    Encryption is for security, transforming data into an unreadable format using a secret key, while encoding is for compatibility, changing data into a specific format for proper transmission or storage.
+
+Types of Protocols:
+    1.HTTP - Used in web communication & api communications, Used to send data b/w client and server 
+    2.HTTPS - Secured HTTP, Everything is encrypted, uses ssl certificates, protects passwords,tokens,etc 
+    3.TCP - Ensures no data loss
+    4.SMTP - used to transfer mails
+    5.FTP - File Transfer Protocol 
+    6.FTPS - File Transfer Protocol Secured 
+    7.UDP - User Diagram Protocol, used when speed, accuracy, is needed, no retrying, faster but delivery is not guaranteed, live streaming, online gaming.
+
+DNS - Domain Naming Server, converts domain name to ip address 
+
+Types of server:
+    1. Database Server : stores and manages data 
+    2. File/storage server : Stores images, files,media. eg: aws - s3, google cloud storage 
+    3. Mail Server : manage mails 
+    4. Application Server : Provides the logic for a application, eg: node + express server 
+
+Node js - Ryan Dahl - 2009
+
+Node js is a runtime environment of JS  that allows developers to run JS outsside the browser. It is built on top of chromes v8 engine
+
+    Features
+        1. Non blocking behaviour - due to event loop architecture
+        2. Faster - built on v8 engine 
+        3. Huge ecosystem - npm packages available
+        4. Asynchronous
+        5. Single threaded - one task executed at a time
+        6. Event driven 
+        7. Cross platform
+
+Modules in JS 
+    1. Built in modules/core module - These are built in modules like fs, http,crypto,etc 
+    2. NPM modules - Modules that are available in npm 
+    3. Local modules - JS files written by user 
+
+Disadvantage of node 
+    1. no middleware support as built in 
+    2. no routing support 
+    3. cannot track changes automattically
+
+
+
+
+Express JS 
+
+    Express.js is a framework of node.js
+    used to built api and server applications easily
+    it reduces manual code, gives useful functions(routing, middleware, HTTP handling etc)
+    it is minimal, fast and lightweight.
+
+    Steps to create express js :
+        1. create a folder for server 
+        2. npm init - to create package.json file 
+        3. create a file for server(index.js) 
+        4. install express npm i express 
+        5. import express
+        6. create a server using express 
+        7. declare a port to run the application
+        8. tell server to listen to that port 
+        9. install cors 
+        10. import cors 
+        11. tell server to use cors 
+        12. tell server to use express.json() to parse 
+
+MVC architecture
+    one of the most popular architecture patterns in web development. By dividing an web application into three interconnected components - model,view and controller. MVC promotes organized, maintenable and scalable code.
+
+    Model : Represents the data, it interacts with database and processes data 
+
+    View : Handles the presentation layer 
+
+    Controller : It takes user input, interacts with model and updates view accordingly 
+
+    Router : Router handles the url redirections, router level middleware controls   
+
+
+    Middleware 
+
+        Middleware in express refers to functions that process requests before reaching the route handlers. These functions can modify the request and response objects, end the request-response cycle, or call the next middleware function.
+
+        next() : The function is used to pass the control to next middleware in stack if the current one doesnt end the request response cycle 
+
+        Application level middleware : it works on the entire express.js application
+        Router level middleware : it works only on the specific router instance 
+        Error handling middleware : middleware used to catch and respond to error 
+        Built in middleware : Express provides built in middleware to help with common tasks
+        Third party middleware : developed by external developers
+
+    CORS 
+        Cross Origin Resource Sharing is a mechanism for integrating applications. CORS defines a way for a client web applications that are loaded in one domain to interact with resources in a different domain.
+
+Database
+
+    A Database is an organized collection of data that can store, managed and accessed, alows application to store data permanently
+
+    Database consists of collection of tables or documents/collection 
+
+    Each table/document consists of fields(name,age,etc) 
+
+    field -> Document -> collection -> Database
+
+    eg: Database consists of one or more collections (students,trainers,managers,etc)
+    Each collection contains one or more documents
+        student collection contains details of john,mary,vargeese,etc 
+    Each document contains one or more fields
+        john contains name,age,blood group etc 
+
+    Database are of two types: 
+        1. Relational Database (SQL - Based)
+        2. Non - Relational Database (No - SQL Based) 
+
+    Schema is the blueprint or structure that defines how data is organized and stored in a database
+        1.Relational Database
+            Data stored in fixed schema
+            SQL queries are used to communicate with database
+            eg: Mysql,PSQL
+
+        2.Non relational Database
+            Data stored in flexible schema
+            Stored as documents, key-value pairs, graphs
+            Best for rapidly changing data 
+            Best for non structured data 
+            Scalable, large scale applications
+            Modern application require flexible schema   
+    
+    MongoDb
+
+        MongoDb is a non relational, document based database
+        Data are stored in JSON like format
+        BSON - Binary json
+        introduced in 2007
+
+        MongoDb has three products:
+            MongoDb Atlas(cloud based)
+            MongoDb compass(community edition)
+            Enterprise edition (company)
+
+        MongoDb has two interfaces:
+            GUI
+            CLI - MongoDb shell - mongosh
+
+        MongoDb basic commands
+            
+            1. use - switch b/w db - use dbName
+            2. show collections
+            3. db.users.find() - retrieves all the collections
+            4. db.createCollection('collectionName') - create collection 
+            5. db.collectionname.drop - delete collection 
+            6. db.collectionname.insertone({}) - insert 
+
+        MOngoose
+ 
+            Mongoose is a popular ODM(Objecct Data Modelling) library for MongoDB and node.js that simplifies database interactions by providing a schema based solution to model application data.
+
+            A schema defines the structure of your collection documents. A mongoose schema maps directly to a MongoDb collection
+
+        Models 
+            
+            Models take your schema and apply it to each document in its collection. Models are responsible for all document interactions such as CRUD operations.
+
+        A MongoDB connection string is a URI like string that contains all the information required to establish a connection to a MongoDB database.
+
+        URI - Uniform Resource Identifier 
+
+JSON Web Token (JWT):
+
+
+
+
+npm i @react-oauth/google
+
+    install
+    create a new project
+    credentials -> consent screen -> fill the details 
+    get client Id
+    in main.jsx import react-oauth
+
+
+    
+Bearer Authorization is an HTTP authentication scheme. In this approach, the client includes an access token in the "Authorization" header using the "Bearer" scheme, granting permission to access protected resources. 
+The server validates the token for authorization. It's a widely used method for securing API access, especially in scenarios involving third-party applications
+
+
+Multer 
+
+Multer is a node.js middleware for handling multipart/form-data, which is primarily used for uploading files.
+
+Features :
+
+    File Uploads
+    
+    Middleware : integrates seamlessly with express.js middleware, making it easy to handle file uploads within routes
+
+    File Storage : Provides options to store in specific location
+
+    File filtering : Can give criterias
+
+    Error handling : Offers error handling while uploading files
+
+
+
+Stripe :
+
+    1.Create Account
+    2.New Project 
+    3.2 key 
+        1.Publishable Key 
+        2.Secret Key 
+
+
+    Core Principles:
+        Frontend never handles money, backend does 
+
+    react/fe -> collects card details (via stripe)
+    node/be -> creates payment intent and confirms payment 
+    stripe -> handles the payment gateway 
+
+    Step 1:
+        create an account in stripe, create a project 
+
+    Publishable Key 
+        Used to identify which stripe account the request belongs to 
+        initialize stripe elements(UI)
+        Collect card details securely 
+
+    Secret Key 
+        Initialize payments 
+        capture payments 
+        issue refunds 
+
+    Payment flow 
+        1.load stripe ui - Publishable 
+        2.enter card details - publishable 
+        3.initialize payments - secret 
+        4.confirm payment - both
